@@ -1,0 +1,25 @@
+{
+    "name": "Charles Johnson",
+    "age": 101,
+    "address": {
+        "street": "Cox Trafficway",
+        "city": "Avilaton",
+        "state": "Alabama",
+        "zip": "99192"
+    },
+    "contact": {
+        "phone": "740-332-7602x903",
+        "servicePhone": "800192699"
+    },
+    "birthday": "1924-28-11",
+    "ip": "189.84.102.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong music system Democrat why few course clearly. Size might every line girl citizen suggest. Factor yard develop live class product guess.",
+        "bio": "Force hear accept name. Next success same game less great Democrat fly. Chair agency thousand third human."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
