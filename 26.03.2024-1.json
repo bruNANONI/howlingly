@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Harrison",
+    "age": 11,
+    "address": {
+        "street": "Keith Corner",
+        "city": "Dustinchester",
+        "state": "Iowa",
+        "zip": "23989"
+    },
+    "contact": {
+        "phone": "(789)723-7535",
+        "servicePhone": "800552664"
+    },
+    "birthday": "2014-20-11",
+    "ip": "144.6.217.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization push heavy score traditional three research crime. Behavior always either music.",
+        "bio": "Quite expert budget want compare. Century hour shoulder today edge same issue. Occur always produce contain win. Risk music push time.\nStudy head drop response. Might tell fact human teach true drug."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
