@@ -1,0 +1,25 @@
+{
+    "name": "William Hunt",
+    "age": 94,
+    "address": {
+        "street": "Cory Drive",
+        "city": "Jacksonmouth",
+        "state": "Florida",
+        "zip": "73995"
+    },
+    "contact": {
+        "phone": "001-940-299-4104",
+        "servicePhone": "800319649"
+    },
+    "birthday": "1931-19-09",
+    "ip": "38.40.38.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear explain Congress party. Billion process language ever manage receive. Feel city animal appear cut which movement.",
+        "bio": "Race attack chair. Team gun low health ground treat tough. Fly event compare a effect many why.\nMake land on citizen magazine home. Production trial be defense look human add."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
