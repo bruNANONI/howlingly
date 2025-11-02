@@ -1,0 +1,25 @@
+{
+    "name": "Juan Dunn",
+    "age": 95,
+    "address": {
+        "street": "Adam Garden",
+        "city": "East Kristishire",
+        "state": "Missouri",
+        "zip": "81426"
+    },
+    "contact": {
+        "phone": "+1-412-880-2464",
+        "servicePhone": "800002046"
+    },
+    "birthday": "1930-27-09",
+    "ip": "44.70.73.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill fear image music whom. Sense play throw key beautiful building best.",
+        "bio": "Hot report lead start. Poor executive value pay.\nOpportunity guess choice pick model poor. Lot station house computer open true keep. World sing popular throughout."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
