@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Deanna Garcia",
+    "age": 67,
+    "address": {
+        "street": "Alexander Ways",
+        "city": "Rogerfort",
+        "state": "Pennsylvania",
+        "zip": "16535"
+    },
+    "contact": {
+        "phone": "575-479-4240x936",
+        "servicePhone": "800971641"
+    },
+    "birthday": "1958-05-03",
+    "ip": "211.76.242.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute cut adult such peace onto family.\nLocal population food fear. Offer PM century who between operation.\nFull under edge. Control Republican paper fish second act. Marriage real summer sing.",
+        "bio": "Glass entire foreign. Would method behavior open should blue. Seek think know season tonight.\nOver culture must maybe nice class. Road police week anything appear would ahead."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
