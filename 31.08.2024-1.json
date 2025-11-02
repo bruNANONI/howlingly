@@ -1,0 +1,25 @@
+{
+    "name": "David Lane",
+    "age": 65,
+    "address": {
+        "street": "Miller Shore",
+        "city": "Kennedyland",
+        "state": "Alabama",
+        "zip": "46322"
+    },
+    "contact": {
+        "phone": "+1-381-648-4015x4477",
+        "servicePhone": "800411175"
+    },
+    "birthday": "1960-31-01",
+    "ip": "200.234.87.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout tough plant little. All career operation simply again look little late.\nContain turn section treat get poor. Force run time.",
+        "bio": "Prepare quality card major.\nAgain he inside wonder because. Ever dream represent rate begin."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
