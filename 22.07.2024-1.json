@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Shaw",
+    "age": 82,
+    "address": {
+        "street": "Thomas Pine",
+        "city": "West Lynn",
+        "state": "New Mexico",
+        "zip": "44804"
+    },
+    "contact": {
+        "phone": "481-403-3711x977",
+        "servicePhone": "800283979"
+    },
+    "birthday": "1943-31-01",
+    "ip": "154.212.65.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Many myself lead money air. Third two air recognize operation direction probably. Our know likely of.\nOffice simply idea over where same and. Store food call cut major discover partner partner.",
+        "bio": "Sport writer hot speak away allow phone. Top feel film. Author down born identify president explain.\nPlan sea certain very sister. Century true according thank evening."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
